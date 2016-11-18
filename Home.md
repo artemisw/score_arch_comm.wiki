@@ -1,6 +1,5 @@
-Welcome to the score_arch_comm wiki!
-
 # A real-time score counting and recording system (v0.1)
+
 	1.Using CloudMqtt server to information relay
 	2.python code(mqttClient.py) for listening and counting
 	3.python code(arch_scorer.py) for GUI input score
@@ -8,7 +7,7 @@ Welcome to the score_arch_comm wiki!
 		including smartphone/tablet/ ... 
 	5. the X/10/M will be counting 
 	
-* Usage method:
+## * Usage method:
 		1. All the information will send to the mqtt server(CloudMqtt) and be relayed to the counting PC.  
 		2. Each archer will using his/her own input device to upload his/her score
 		3. Based on the ability/limitation of server, All the archers will using the same ID/PW 
@@ -28,7 +27,7 @@ Welcome to the score_arch_comm wiki!
 				using another number ==> Can work!! but system cannot find it's wrong 
 				
 				
-* Need to be improved
+## * Need to be improved
 	1. 1. Need internet(using public mqtt server) 
 		--> can build our mqtt server => using only intranet -->still need wifi/intranet cover
 	
